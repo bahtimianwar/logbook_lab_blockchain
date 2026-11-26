@@ -295,5 +295,3 @@ Sumber yang dipelajari dan diadaptasi:
 - Dokumentasi Solidity dan Remix IDE.
 - Kerangka kontrak ChainTodo dari dokumen tugas sebagai acuan struktur. Kontrak `LogbookLab` ditulis ulang sesuai studi kasus logbook.
 - Bantuan AI: Claude (Anthropic) dipakai untuk membantu menyusun kerangka kontrak, kode Flutter, pencarian penyebab error, dan penyusunan dokumentasi. Seluruh kode dijalankan dan diuji sendiri oleh kelompok.
-
-Seluruh anggota kelompok memahami dan mampu menjelaskan kode yang dikumpulkan.
