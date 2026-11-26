@@ -250,17 +250,10 @@ Yang sudah diuji dan berhasil:
 2. **Jaringan Sepolia tidak tampil di MetaMask.** Solusi: mengaktifkan opsi jaringan uji di pengaturan MetaMask. Alamat akun sama di semua jaringan EVM.
 3. **Sebagian faucet mensyaratkan saldo mainnet**, tidak cocok untuk wallet baru. Solusi: memakai Google Cloud Web3 Faucet yang tidak mensyaratkan saldo mainnet.
 4. **Verifikasi Etherscan gagal.** Solusi: versi compiler, optimization, dan EVM version harus identik dengan saat kompilasi di Remix.
-5. **`curl` di PowerShell adalah alias `Invoke-WebRequest`** sehingga uji RPC gagal. Solusi: memakai `Invoke-RestMethod` untuk menguji RPC (hasil `0xaa36a7` adalah chain ID Sepolia).
-6. **`EthereumAddress` tidak dikenali pada `web3dart` 3.x.** Solusi: menambahkan paket `wallet`, mengimpornya, dan memakai `eip55With0x`.
-7. **Waktu blockchain dalam detik, `DateTime` Dart dalam milidetik, dan angka bertipe `BigInt`.** Solusi: mengalikan dengan 1000 saat konversi dan mengonversi `BigInt` secara eksplisit.
-8. **Alat dapat dipinjam ganda pada draf awal kontrak.** Solusi: `mapping` status pinjam di kontrak, dan alat yang sedang dipinjam dinonaktifkan di UI.
-9. **Satu private key di `.env` membuat semua pengguna memakai satu wallet.** Solusi: private key diisi pengguna di menu Setting, tidak lagi di `.env`.
-10. **Berkas state terpotong sehingga muncul 15 error pada analyzer.** Solusi: mengganti dengan berkas utuh, bukan potongan kode.
-11. **Commit lokal belum terkirim ke remote** (branch ahead 2 commit). Solusi: melakukan push setelah memeriksa status dengan `git status`.
-12. **Mode gelap kontrasnya buruk.** Solusi: mode gelap dihapus, memakai satu tema oranye dan putih.
-13. **Build APK crash karena RAM laptop kecil.** Solusi: menurunkan `org.gradle.jvmargs`, menutup aplikasi lain, dan build di laptop anggota lain dengan target `android-arm64`.
-14. **Repositori bersarang** (folder `.git` di dalam folder proyek) tercatat sebagai submodule dan push ditolak. Solusi: menghapus pencatatan folder bersarang dari index (`git rm --cached`) atau mulai bersih dengan clone baru, tanpa `git push --force`.
-
+5. **`EthereumAddress` tidak dikenali pada `web3dart` 3.x.** Solusi: menambahkan paket `wallet`, mengimpornya, dan memakai `eip55With0x`.
+6. **Alat dapat dipinjam ganda pada draf awal kontrak.** Solusi: `mapping` status pinjam di kontrak, dan alat yang sedang dipinjam dinonaktifkan di UI.
+7. **Satu private key di `.env` membuat semua pengguna memakai satu wallet.** Solusi: private key diisi pengguna di menu Setting, tidak lagi di `.env`.
+8. **Build APK crash karena RAM laptop kecil.** Solusi: menurunkan `org.gradle.jvmargs`, menutup aplikasi lain, dan build di laptop anggota lain dengan target `android-arm64`.
 ## Pembagian Tugas
 
 Pembagian berdasarkan penanggung jawab modul: menjalankan, menguji, memahami, dan menjelaskan modul tersebut.
